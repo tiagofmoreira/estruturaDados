@@ -1,2 +1,2 @@
-# engenhariaSoftware
+# estruturaDados
 Primeira aula sobre Git
